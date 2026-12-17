@@ -19,7 +19,7 @@ A real-time, dual-hand virtual mouse and Windows system volume controller built 
 ## Installation & Usage
 
 ```bash
-git clone [https://github.com/garvit-jain404/gesture-controller.git](https://github.com/garvit-jain404/gesture-controller.git)
+git clone https://github.com/garvit-jain404/gesture-controller.git
 cd gesture-controller
 pip install -r requirements.txt
 python mouse.py
